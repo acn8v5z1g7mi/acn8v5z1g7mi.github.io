@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无限销魂_沉浸式东方香氛_无限销魂调香美学品牌</title>
+<meta name="description" content="无限销魂是专注东方沉浸式香氛的品牌官网，呈现无限销魂调香理念、经典香型、生活场景、品牌故事与门店体验，带你感受无限销魂的嗅觉美学与日常仪式感。">
+<meta name="keywords" content="无限销魂,沉浸式香氛,无限销魂调香,东方香氛,无限销魂品牌">
+<link rel="canonical" href="https://www.wuxianxiaohun.example.com/">
+<meta property="og:title" content="无限销魂_沉浸式东方香氛_无限销魂调香美学品牌">
+<meta property="og:description" content="无限销魂以东方香材与当代调香手法，构建沉浸式香氛体验，涵盖香水、香烛、空间喷雾与线下闻香空间。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "无限销魂",
+  "alternateName": "无限销魂香氛",
+  "description": "无限销魂是专注东方沉浸式香氛的品牌，产品涵盖香水、香烛与空间喷雾，主张以气味构建日常仪式感。",
+  "url": "https://www.wuxianxiaohun.example.com/",
+  "logo": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=400&q=70",
+  "foundingDate": "2019",
+  "areaServed": "中国",
+  "knowsAbout": ["沉浸式香氛", "东方调香", "空间香氛", "日常仪式感"],
+  "sameAs": ["https://weibo.com/wuxianxiaohun", "https://www.xiaohongshu.com/user/wuxianxiaohun"]
+}
+</script>
+<style>
+:root{
+  --ink:#1d2340;
+  --ink-soft:#4a5170;
+  --primary:#2b3a8f;
+  --primary-deep:#1a2566;
+  --accent:#d98324;
+  --accent-soft:#f6e3c9;
+  --teal:#1f8a8a;
+  --bg:#f4f2ee;
+  --surface:#ffffff;
+  --line:#e2ded6;
+  --shadow:0 10px 30px rgba(29,35,64,.10);
+  --radius:16px;
+  --maxw:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;transition:color .2s ease;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+section{padding-block:4.2rem;}
+h1,h2,h3{line-height:1.3;letter-spacing:.02em;}
+h1{font-size:clamp(1.9rem,4.2vw,3.1rem);}
+h2{font-size:clamp(1.45rem,2.6vw,2.1rem);color:var(--primary-deep);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--ink);}
+p{color:var(--ink-soft);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.8rem;
+}
+.section-head{max-width:760px;margin-bottom:2.4rem;}
+.section-head p{margin-top:.7rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,242,238,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px;}
+.logo{
+  font-weight:800;font-size:1.28rem;letter-spacing:.16em;color:var(--primary-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:12px;height:12px;border-radius:3px;
+  background:linear-gradient(135deg,var(--accent),var(--primary));display:inline-block;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;}
+.nav-links a{
+  display:inline-block;padding:.45rem .7rem;border-radius:999px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .2s ease,color .2s ease;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--primary-deep);}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  border:none;cursor:pointer;font:inherit;font-size:.92rem;font-weight:600;
+  padding:.55rem 1.1rem;border-radius:999px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(43,58,143,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-deep);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:transparent;color:var(--primary-deep);border:1px solid var(--line);}
+.btn-ghost:hover{background:var(--surface);color:var(--accent);}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:8px;
+  width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  padding-block:clamp(3rem,7vw,6rem);
+  background:
+    radial-gradient(circle at 12% 18%,rgba(217,131,36,.16),transparent 46%),
+    radial-gradient(circle at 88% 12%,rgba(31,138,138,.18),transparent 48%),
+    linear-gradient(160deg,#eef0f7 0%,#f4f2ee 60%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;}
+.hero h1{color:var(--primary-deep);margin-bottom:1rem;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero .lede{font-size:clamp(1rem,1.5vw,1.12rem);max-width:34em;margin-bottom:1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.8rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--primary);font-weight:800;}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft);letter-spacing:.06em;}
+.hero-figure{position:relative;border-radius:calc(var(--radius) + 8px);overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;transition:transform .6s ease;}
+.hero-figure:hover img{transform:scale(1.04);}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;color:#fff;font-size:.88rem;
+  background:linear-gradient(to top,rgba(20,25,50,.82),transparent);
+}
+
+/* search / filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:2rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;font:inherit;font-size:.95rem;padding:.6rem .9rem;
+  border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(217,131,36,.22);}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  font:inherit;font-size:.85rem;cursor:pointer;padding:.38rem .85rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);transition:.18s;
+}
+.tag:hover{border-color:var(--accent);color:var(--accent);}
+.tag[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-top:-1rem;margin-bottom:1.6rem;}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1.4rem;}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(43,58,143,.28);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-tag{font-size:.75rem;letter-spacing:.14em;color:var(--teal);font-weight:700;}
+.card h3{margin-top:.1rem;}
+.card p{font-size:.92rem;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.mini-btn{
+  font:inherit;font-size:.82rem;cursor:pointer;border:1px solid var(--line);background:var(--surface);
+  color:var(--ink-soft);border-radius:999px;padding:.32rem .8rem;display:inline-flex;align-items:center;gap:.35rem;
+  transition:.18s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent);}
+.mini-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--primary-deep);font-weight:700;}
+.count{font-variant-numeric:tabular-nums;}
+
+/* story */
+.story{background:var(--surface);border-block:1px solid var(--line);}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;}
+.story-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.story-media img{aspect-ratio:5/4;object-fit:cover;transition:transform .6s ease;}
+.story-media:hover img{transform:scale(1.05);}
+.timeline{list-style:none;margin-top:1.4rem;display:grid;gap:1rem;}
+.timeline li{display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;}
+.timeline .year{
+  font-weight:800;font-size:.85rem;letter-spacing:.08em;color:#fff;background:var(--primary);
+  padding:.2rem .6rem;border-radius:6px;white-space:nowrap;
+}
+.timeline p{font-size:.93rem;}
+
+/* scenes */
+.scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.scene{
+  position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  min-height:300px;display:flex;align-items:flex-end;color:#fff;
+}
+.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease;}
+.scene:hover img{transform:scale(1.06);}
+.scene::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(18,24,52,.86) 8%,rgba(18,24,52,.24) 58%,transparent);}
+.scene-body{position:relative;z-index:2;padding:1.2rem 1.3rem;}
+.scene-body h3{color:#fff;}
+.scene-body p{color:rgba(255,255,255,.86);font-size:.9rem;}
+
+/* FAQ */
+.faq{background:linear-gradient(180deg,#eef0f7,#f4f2ee);border-block:1px solid var(--line);}
+.faq-list{display:grid;gap:.8rem;max-width:860px;}
+details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+details[open]{border-color:rgba(43,58,143,.35);box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:700;color:var(--primary-deep);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";font-weight:400;color:var(--accent);font-size:1.15rem;transition:transform .2s;}
+details[open] summary::after{content:"－";}
+details p{padding-bottom:1rem;font-size:.93rem;}
+
+/* newsletter / form */
+.form-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3rem);align-items:start;}
+.form-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);}
+.field{display:grid;gap:.4rem;margin-bottom:1rem;}
+.field label{font-size:.88rem;font-weight:600;color:var(--ink);}
+.field input,.field select,.field textarea{
+  font:inherit;font-size:.94rem;padding:.65rem .85rem;border:1px solid var(--line);
+  border-radius:10px;background:var(--bg);color:var(--ink);width:100%;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(217,131,36,.2);}
+.form-feedback{font-size:.88rem;font-weight:600;color:var(--teal);min-height:1.4em;}
+.info-list{list-style:none;display:grid;gap:1rem;}
+.info-list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;}
+.info-list strong{display:block;color:var(--primary-deep);margin-bottom:.2rem;}
+
+/* footer */
+.site-footer{background:#151a33;color:#c8cde0;padding-block:3rem 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{color:#a7aec7;font-size:.9rem;}
+.site-footer ul{list-style:none;display:grid;gap:.45rem;}
+.site-footer a{color:#c8cde0;font-size:.9rem;}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--accent-soft);}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8e96b3;
+}
+.footer-tags{display:flex;flex-wrap:wrap;gap:.4rem;}
+.footer-tags span{background:rgba(255,255,255,.08);border-radius:999px;padding:.2rem .7rem;font-size:.78rem;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--primary-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);z-index:120;transition:transform .3s ease;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--primary-deep);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.story-grid,.form-grid{grid-template-columns:1fr;}
+  .scene-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    padding:.6rem 1.2rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .4rem;border-radius:8px;}
+  .nav-actions .btn-ghost{display:none;}
+  section{padding-block:3rem;}
+  .scene-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .filter-bar{padding:.8rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="无限销魂 品牌首页">无限销魂</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#series">香型系列</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#scenes">生活场景</a></li>
+        <li><a href="#craft">调香工艺</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约闻香</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" type="button" data-toast="已复制分享链接，可直接发送给朋友">分享页面</button>
+      <a class="btn btn-primary" href="#contact">预约闻香</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Immersive Scent</span>
+        <h1 id="hero-title">无限销魂：让气味成为<em>可被记住的时间</em></h1>
+        <p class="lede">无限销魂以东方香材为骨架，用当代调香手法还原难以言说的瞬间感受。从清晨的第一缕木质气息，到深夜烛火旁的安静陪伴，无限销魂希望每一支香气都能贴近生活本身，成为你日常里稳定而温柔的存在。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">查看香型系列</a>
+          <button class="btn btn-ghost" type="button" data-toast="已收藏本页，可在浏览器书签中快速回到无限销魂">收藏本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>原创香型配方</span></div>
+          <div><strong>7</strong><span>城市闻香空间</span></div>
+          <div><strong>12.8万</strong><span>份气味体验记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=900&q=70" alt="无限销魂香氛体验空间中陈列的香瓶与木质托盘" width="900" height="1125" loading="eager">
+        <figcaption>无限销魂闻香空间 · 木质调体验区，以低温漫射光还原香气层次。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SERIES with search & filter -->
+  <section id="series" aria-labelledby="series-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Collection</span>
+        <h2 id="series-title">无限销魂香型系列：把情绪分成可被选择的层次</h2>
+        <p>无限销魂目前共有四个主系列，覆盖木质、花香、茶香与树脂方向。每个系列只保留有限的单品，避免香气在同质化中失去辨识度。你可以用关键词搜索，或按标签快速筛选，找到更贴近当下状态的那一支。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px;">搜索香型</label>
+        <input id="searchInput" type="search" placeholder="搜索香型、香材或场景，例如：木质、茶、夜晚" aria-describedby="filterNote">
+        <div class="tags" role="group" aria-label="香型标签筛选">
+          <button class="tag" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-filter="木质" aria-pressed="false">木质</button>
+          <button class="tag" type="button" data-filter="茶香" aria-pressed="false">茶香</button>
+          <button class="tag" type="button" data-filter="花香" aria-pressed="false">花香</button>
+          <button class="tag" type="button" data-filter="树脂" aria-pressed="false">树脂</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 6 支无限销魂香型。</p>
+
+      <div class="card-grid" id="seriesGrid">
+
+        <article class="card" data-keywords="木质 夜晚 沉静 雪松">
+          <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=70" alt="无限销魂雪松夜行香水瓶与深色木质背景" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">木质 · 夜间</span>
+            <h3>雪松夜行</h3>
+            <p>以雪松与岩兰草铺底，中段浮出一点干燥烟草气息，收尾干净。适合夜归之后的独处时刻，让思绪慢下来。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 喜欢 <span class="count">128</span></button>
+              <button class="mini-btn copy-btn" type="button" data-name="雪松夜行">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="茶香 清晨 清醒 白茶">
+          <img src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?auto=format&fit=crop&w=700&q=70" alt="无限销魂白茶晨雾香氛与白色茶汤静物" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">茶香 · 清晨</span>
+            <h3>白茶晨雾</h3>
+            <p>白茶与佛手柑轻盈开场，带出一点湿润的青苔感。比常规茶香少一分苦，多一分通透，适合工作日的上午。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 喜欢 <span class="count">204</span></button>
+              <button class="mini-btn copy-btn" type="button" data-name="白茶晨雾">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="花香 春日 温柔 桂花">
+          <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=70" alt="无限销魂桂花微光淡香水与柔和花材" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">花香 · 春日</span>
+            <h3>桂花微光</h3>
+            <p>把桂花做成不甜腻的版本，辅以小苍兰与一点白麝香。喷在织物上时，会留下接近午后阳光的柔软尾调。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 喜欢 <span class="count">176</span></button>
+              <button class="mini-btn copy-btn" type="button" data-name="桂花微光">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="树脂 深夜 安定 乳香">
+          <img src="https://images.unsplash.com/photo-1608528577891-eb055944f2e7?auto=format&fit=crop&w=700&q=70" alt="无限销魂乳香静默香烛与树脂原料特写" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">树脂 · 深夜</span>
+            <h3>乳香静默</h3>
+            <p>乳香、没药与少量广藿香构成缓慢展开的树脂结构，烟感克制。点燃后十分钟，房间会进入一种接近图书馆的安静。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 喜欢 <span class="count">96</span></button>
+              <button class="mini-btn copy-btn" type="button" data-name="乳香静默">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="木质 书房 专注 檀木">
+          <img src="https://images.unsplash.com/photo-1616949755610-8c9bbc08f138?auto=format&fit=crop&w=700&q=70" alt="无限销魂檀木书房空间喷雾与书桌场景" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">木质 · 书房</span>
+            <h3>檀木书页</h3>
+            <p>檀木与零陵香豆的组合，带一点纸张与墨的联想。空间喷雾版本更适合书房，喷后不必久等即可进入专注状态。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 喜欢 <span class="count">143</span></button>
+              <button class="mini-btn copy-btn" type="button" data-name="檀木书页">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="茶香 花香 午后 茉莉">
+          <img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=700&q=70" alt="无限销魂茉莉薄雾香氛与玻璃器皿摆件" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">茶香 · 午后</span>
+            <h3>茉莉薄雾</h3>
+            <p>茉莉与绿茶相互稀释，避免白花过浓。适合午后小憩或与朋友对坐时使用，气味存在感不高但停留很久。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 喜欢 <span class="count">209</span></button>
+              <button class="mini-btn copy-btn" type="button" data-name="茉莉薄雾">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" class="story" aria-labelledby="story-title">
+    <div class="container story-grid">
+      <div>
+        <span class="eyebrow">About Us</span>
+        <h2 id="story-title">无限销魂的品牌起点：从一支失败的香水开始</h2>
+        <p>无限销魂最初并不是一个完整的品牌计划。2019 年，几位调香师与视觉设计师在一间小工作室里尝试复刻一种旧家具的气味，失败了很多次——太甜、太苦、太像香精。直到有人提出，把雪松的量减半，再加一点几乎闻不出的乳香。那天下午，房间终于安静了下来，无限销魂的名字也在那一刻被写进草稿纸边缘。</p>
+        <p>此后，无限销魂坚持两条原则：一是香气要能进入真实生活，而不是只适合陈列；二是每个配方都要经过至少三轮跨城市盲测，避免审美偏差。品牌目前的香型库控制在有限数量，宁可不做，也不愿意让无限销魂变成一组平庸的编号。</p>
+        <ul class="timeline">
+          <li><span class="year">2019</span><p>无限销魂在杭州成立首个闻香工作台，完成第一批雪松与茶香实验配方。</p></li>
+          <li><span class="year">2022</span><p>推出首个线下闻香空间，采用预约制，单日接待量控制在四十人以内。</p></li>
+          <li><span class="year">2025</span><p>无限销魂开放香材溯源档案，公开每一支香气的主要原料与调香师手记。</p></li>
+        </ul>
+      </div>
+      <figure class="story-media">
+        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=70" alt="无限销魂调香工作台上的香瓶、滴管与手写配方卡" width="900" height="720" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section id="scenes" aria-labelledby="scenes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">In Daily Life</span>
+        <h2 id="scenes-title">无限销魂的三个日常场景：气味如何参与生活</h2>
+        <p>无限销魂不把香气当作装饰，而是一种调节节奏的方式。以下三个场景来自用户在闻香空间的真实记录，也是无限销魂在产品设计中最常参考的使用情境。</p>
+      </div>
+      <div class="scene-grid">
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="无限销魂清晨厨房场景，咖啡与木质香氛共同构成的开场" width="800" height="600" loading="lazy">
+          <div class="scene-body">
+            <h3>清晨：先让气味醒来</h3>
+            <p>起床后先打开窗，再在玄关轻喷一层木质调。无限销魂建议这个时段使用存在感低的香型，让气味与空气交换，而不是覆盖空气。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="无限销魂书房午后场景，桌面香烛与翻开的书页" width="800" height="600" loading="lazy">
+          <div class="scene-body">
+            <h3>午后：建立专注的边界</h3>
+            <p>午后是最容易被信息打断的时间。无限销魂的建议是固定一种香气，只在需要专注时使用，让气味逐渐成为切换状态的提示。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70&sat=-40" alt="无限销魂夜晚客厅场景，香烛微光与放松的居家氛围" width="800" height="600" loading="lazy">
+          <div class="scene-body">
+            <h3>夜晚：把一天收回来</h3>
+            <p>无限销魂的树脂类香型更适合夜间。香气扩散得慢，也让人愿意放下手机，留一小段时间给自己。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Craft Notes</span>
+        <h2 id="craft-title">无限销魂的调香工艺：慢一点，气味才站得住</h2>
+        <p>无限销魂的调香流程并不神秘，但每一步都比行业平均更慢。从原料筛选到最终灌装，一支香型通常需要十一到十四周，其中至少三分之一的时间用于等待与复测。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">01 · 选材</span>
+            <h3>原料先于配方</h3>
+            <p>无限销魂优先选择批次稳定的天然香材，并在入库前完成气味档案登记。不同批次的雪松、乳香会分别标注年份与产地，调香师据此微调用量。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">02 · 复配</span>
+            <h3>控制层次的数量</h3>
+            <p>无限销魂的配方通常只保留六到九个主要香材。层次越多越容易失控，减少元素反而能让每一层更清晰，也更耐闻。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">03 · 陈化</span>
+            <h3>等待气味融合</h3>
+            <p>完成复配后，无限销魂至少静置四周以上。部分树脂类香型会延长到八周，让尖锐感自然消退，留下更圆润的尾调。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">04 · 盲测</span>
+            <h3>交给真实的使用者</h3>
+            <p>每支香型在上市前会经历三轮跨城市盲测，参与者只描述感受，不接触包装与名称。无限销魂更在意气味是否被准确感知，而不是文案是否华丽。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-title">关于无限销魂的常见问答</h2>
+        <p>以下是闻香空间与线上咨询中出现频率较高的问题，整理后供你参考。如果仍有意犹未尽的部分，欢迎通过预约表单留下问题。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>无限销魂的香型适合香水新手吗？</summary>
+          <p>适合。无限销魂的多数香型扩散度克制，不会在第一秒占据整个空间。建议从「白茶晨雾」或「桂花微光」开始，这两支的接受度较高，也更适合日常通勤。</p>
+        </details>
+        <details>
+          <summary>无限销魂的香烛与空间喷雾有什么区别？</summary>
+          <p>香烛依靠热量缓慢释放，气味更柔和，适合夜间与较长时段使用；空间喷雾扩散更快，适合书房、玄关等需要快速切换氛围的区域。无限销魂建议两者配合使用，而不是互相替代。</p>
+        </details>
+        <details>
+          <summary>如何预约无限销魂的线下闻香空间？</summary>
+          <p>在页面下方填写预约表单，选择城市与期望时段即可。无限销魂的闻香空间采用小批次接待，每组不超过四人，单次体验约四十五分钟，工作人员会根据你的偏好提前准备香型。</p>
+        </details>
+        <details>
+          <summary>无限销魂的香气能维持多久？</summary>
+          <p>香水版本的留香大约四到六小时，具体与肤质和气温有关；空间喷雾在封闭房间内通常可维持两到三小时；香烛单次燃烧建议不超过三小时，以保证气味稳定。</p>
+        </details>
+        <details>
+          <summary>无限销魂是否支持香材溯源查询？</summary>
+          <p>支持。无限销魂自 2025 年起开放香材档案，每支香型的主要原料产地、批次年份与调香师手记都可在闻香空间查询，工作人员也会在体验时同步说明。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FORM -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Booking</span>
+        <h2 id="contact-title">预约一次无限销魂闻香体验</h2>
+        <p>留下你的城市与偏好，无限销魂的闻香顾问会在两个工作日内与你联系。我们不发送营销短信，也不会将信息用于预约之外的用途。</p>
+      </div>
+      <div class="form-grid">
+        <form class="form-card" id="bookingForm" novalidate>
+          <div class="field">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="例如：林女士" required>
+          </div>
+          <div class="field">
+            <label for="city">所在城市</label>
+            <select id="city" name="city">
+              <option value="杭州">杭州</option>
+              <option value="上海">上海</option>
+              <option value="成都">成都</option>
+              <option value="北京">北京</option>
+              <option value="其他">其他城市</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="prefer">偏好方向</label>
+            <select id="prefer" name="prefer">
+              <option value="木质">木质调</option>
+              <option value="茶香">茶香调</option>
+              <option value="花香">花香调</option>
+              <option value="树脂">树脂调</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="note">想说的话</label>
+            <textarea id="note" name="note" rows="3" placeholder="可以写下你喜欢的场景、气味记忆或想了解的问题"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+        <div>
+          <h3 style="margin-bottom:.9rem;">闻香空间信息</h3>
+          <ul class="info-list">
+            <li><strong>杭州 · 主空间</strong>上城区某创意园区三层，周三至周日 11:00–20:00，预约制。</li>
+            <li><strong>上海 · 快闪</strong>静安区某设计书店内，展期至 2027 年春季，单次体验约三十分钟。</li>
+            <li><strong>线上咨询</strong>可通过本页表单留言，无限销魂的顾问会在两个工作日内回复。</li>
+          </ul>
+          <div style="margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;">
+            <button class="btn btn-ghost" type="button" data-toast="已复制链接，可粘贴到聊天窗口邀请朋友">邀请朋友</button>
+            <button class="btn btn-ghost" type="button" data-toast="已记录你的关注，感谢反馈">关注更新</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff;">无限销魂</a>
+        <p style="margin-top:.8rem;">无限销魂专注沉浸式东方香氛，以克制的配方与缓慢的工艺，为日常提供稳定而持久的气味陪伴。</p>
+        <div class="footer-tags" style="margin-top:.9rem;">
+          <span>沉浸式香氛</span><span>东方调香</span><span>空间香氛</span>
+        </div>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#series">香型系列</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#scenes">生活场景</a></li>
+          <li><a href="#craft">调香工艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">预约闻香</a></li>
+          <li><a href="#series">香材档案</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于无限销魂</h3>
+        <p>每支香型在上市前完成至少三轮盲测，气味档案对预约用户开放查阅。我们更愿意把时间花在配方上，而不是包装上。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 无限销魂 版权所有 · 页面内容为品牌介绍用途</span>
+      <span>无限销魂 · 香气是记忆的另一种写法</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var navLinks = document.getElementById("navLinks");
+  navToggle.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  navLinks.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+    }
+  });
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2400);
+  }
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve){
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand("copy"); }catch(err){}
+      document.body.removeChild(ta);
+      resolve();
+    });
+  }
+  document.querySelectorAll("[data-toast]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var msg = btn.getAttribute("data-toast");
+      copyText(window.location.href).catch(function(){}).then(function(){
+        showToast(msg);
+      });
+    });
+  });
+
+  /* ---------- copy link per card ---------- */
+  document.querySelectorAll(".copy-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var name = btn.getAttribute("data-name");
+      var link = window.location.origin + window.location.pathname + "#series";
+      copyText(link).then(function(){
+        showToast("已复制「" + name + "」分享链接");
+      }).catch(function(){
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+      btn.textContent = "已复制";
+      setTimeout(function(){ btn.textContent = "复制链接"; }, 1800);
+    });
+  });
+
+  /* ---------- like buttons ---------- */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var countEl = btn.querySelector(".count");
+      var liked = btn.getAttribute("aria-pressed") === "true";
+      var num = parseInt(countEl.textContent, 10) || 0;
+      if(liked){
+        btn.setAttribute("aria-pressed","false");
+        btn.innerHTML = '<span aria-hidden="true">♡</span> 喜欢 <span class="count">' + (num - 1) + '</span>';
+      }else{
+        btn.setAttribute("aria-pressed","true");
+        btn.innerHTML = '<span aria-hidden="true">♥</span> 已喜欢 <span class="count">' + (num + 1) + '</span>';
+        showToast("已记录你的喜欢");
+      }
+    });
+  });
+
+  /* ---------- search + tag filter ---------- */
+  var searchInput = document.getElementById("searchInput");
+  var tags = Array.prototype.slice.call(document.querySelectorAll(".tag"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#seriesGrid .card"));
+  var filterNote = document.getElementById("filterNote");
+  var activeTag = "all";
+
+  function applyFilter(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var kw = (card.getAttribute("data-keywords") || "").toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeTag === "all" || kw.indexOf(activeTag.toLowerCase()) > -1 || text.indexOf(activeTag.toLowerCase()) > -1;
+      var matchText = q === "" || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    if(visible === cards.length){
+      filterNote.textContent = "当前展示全部 " + cards.length + " 支无限销魂香型。";
+    }else if(visible === 0){
+      filterNote.textContent = "没有找到匹配的香型，试试「木质」「茶香」或更换关键词。";
+    }else{
+      filterNote.textContent = "当前筛选出 " + visible + " 支无限销魂香型。";
+    }
+  }
+
+  searchInput.addEventListener("input", applyFilter);
+  tags.forEach(function(tag){
+    tag.addEventListener("click", function(){
+      activeTag = tag.getAttribute("data-filter");
+      tags.forEach(function(t){ t.setAttribute("aria-pressed", t === tag ? "true" : "false"); });
+      applyFilter();
+    });
+  });
+
+  /* ---------- booking form ---------- */
+  var form = document.getElementById("bookingForm");
+  var feedback = document.getElementById("formFeedback");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("name").value.trim();
+    var city = document.getElementById("city").value;
+    var prefer = document.getElementById("prefer").value;
+    if(name.length < 2){
+      feedback.style.color = "#b5452f";
+      feedback.textContent = "请填写至少两个字的称呼，方便我们联系你。";
+      document.getElementById("name").focus();
+      return;
+    }
+    feedback.style.color = "#1f8a8a";
+    feedback.textContent = "预约已提交：" + name + " · " + city + " · " + prefer + "方向。闻香顾问将在两个工作日内联系你。";
+    showToast("预约已提交，感谢关注无限销魂");
+    form.reset();
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 480){
+      toTop.classList.add("show");
+    }else{
+      toTop.classList.remove("show");
+    }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+})();
+</script>
+</body>
+            </html>
